@@ -89,3 +89,11 @@ Never reuse a fact from this list.
 - A pineapple plant takes about 18–24 months (up to ~2 years) to produce one fruit
 - Posted via Metricool for 2026-11-27 18:00 ET, caption: "Boston got hit by a tidal wave of f*cking syrup and Greg has questions 🐊👑 Be honest: has a crow ever looked at you like it knows something? #uselessfacts #funfacts #didyouknow #greg #comedy #history #crows"; TikTok title: "Boston's molasses tidal wave"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-5816611344284761427
+
+## Ep 12 — Useless facts #12 (made 2026-11-30)
+- 1386, Falaise (Normandy): a sow was tried for killing a child and executed, dressed in human clothes
+- Sea cucumbers breathe through their anus (water pumped into "respiratory trees" via the cloaca)
+- World's shortest scheduled flight, Westray to Papa Westray (Orkney, Scotland), takes ~90 seconds; record 53 seconds
+- Humans are the only animals with a true chin
+- Posted via Metricool for 2026-11-30 18:00 ET, caption: "France put a pig on trial in a little f*cking outfit and Greg demands a retrial 🐊👑 Be honest: did you just touch your chin? #uselessfacts #funfacts #didyouknow #greg #comedy #history #seacucumber"; TikTok title: "The pig that went on trial"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=5466804644244897942
