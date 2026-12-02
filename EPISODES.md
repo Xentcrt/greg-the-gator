@@ -97,3 +97,11 @@ Never reuse a fact from this list.
 - Humans are the only animals with a true chin
 - Posted via Metricool for 2026-11-30 18:00 ET, caption: "France put a pig on trial in a little f*cking outfit and Greg demands a retrial 🐊👑 Be honest: did you just touch your chin? #uselessfacts #funfacts #didyouknow #greg #comedy #history #seacucumber"; TikTok title: "The pig that went on trial"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=5466804644244897942
+
+## Ep 13 — Useless facts #13 (made 2026-12-02)
+- 1904 St. Louis Olympic marathon: Fred Lorz, first across the finish line, had ridden part of the course (~11 miles) in a car; he was disqualified
+- A group of flamingos is called a flamboyance
+- Cranberries are sorted by bouncing them: firm, good berries bounce; soft ones don't (bounce-board separators)
+- Canada has over half of the world's lakes (~62%, McGill HydroLAKES database)
+- Posted via Metricool for 2026-12-02 18:00 ET, caption: "Some guy took a car in the Olympic marathon and Greg respects the hustle 🐊👑 Be honest: would you bounce or just sit there like a sad f*cking cranberry? #uselessfacts #funfacts #didyouknow #greg #comedy #olympics #flamingo"; TikTok title: "The Olympic marathon won by car"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2737588718685305514
