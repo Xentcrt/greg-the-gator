@@ -105,3 +105,11 @@ Never reuse a fact from this list.
 - Canada has over half of the world's lakes (~62%, McGill HydroLAKES database)
 - Posted via Metricool for 2026-12-02 18:00 ET, caption: "Some guy took a car in the Olympic marathon and Greg respects the hustle 🐊👑 Be honest: would you bounce or just sit there like a sad f*cking cranberry? #uselessfacts #funfacts #didyouknow #greg #comedy #olympics #flamingo"; TikTok title: "The Olympic marathon won by car"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2737588718685305514
+
+## Ep 14 — Useless facts #14 (made 2026-12-03)
+- Charles Osborne (Iowa) had hiccups for 68 years, 1922–1990 (Guinness record for longest attack of hiccups)
+- A mantis shrimp's punch is strong enough to break aquarium glass
+- Large piles of pistachios can self-heat and spontaneously catch fire (shipped as dangerous cargo)
+- Boring, Oregon is officially paired with Dull, Scotland (2012; later joined by Bland, Australia)
+- Posted via Metricool for 2026-12-03 18:00 ET, caption: "A man hiccuped for 68 f*cking years and Greg can't stop thinking about it 🐊👑 Be honest: how long have YOUR hiccups ever lasted? #uselessfacts #funfacts #didyouknow #greg #comedy #hiccups #mantisshrimp"; TikTok title: "The man who hiccuped for 68 years"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-5145920222750814399
