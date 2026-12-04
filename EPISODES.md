@@ -113,3 +113,11 @@ Never reuse a fact from this list.
 - Boring, Oregon is officially paired with Dull, Scotland (2012; later joined by Bland, Australia)
 - Posted via Metricool for 2026-12-03 18:00 ET, caption: "A man hiccuped for 68 f*cking years and Greg can't stop thinking about it 🐊👑 Be honest: how long have YOUR hiccups ever lasted? #uselessfacts #funfacts #didyouknow #greg #comedy #hiccups #mantisshrimp"; TikTok title: "The man who hiccuped for 68 years"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-5145920222750814399
+
+## Ep 15 — Useless facts #15 (made 2026-12-04)
+- Lord Byron kept a pet bear at Trinity College, Cambridge, because the college banned dogs and had no rule against bears
+- An ostrich's eye is bigger than its brain
+- Chimborazo (Ecuador) is the summit farthest from Earth's centre, so it's closer to space than Everest (equatorial bulge)
+- The rumbling of a growling stomach is called borborygmi (borborygmus)
+- Posted via Metricool for 2026-12-04 18:00 ET, caption: "Lord Byron took a f*cking bear to college and Greg has never been more jealous 🐊👑 Be honest: what would YOU bring to class if dogs were banned? #uselessfacts #funfacts #didyouknow #greg #comedy #history #ostrich"; TikTok title: "The poet who took a bear to college"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2650584082835288254
