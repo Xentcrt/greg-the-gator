@@ -121,3 +121,11 @@ Never reuse a fact from this list.
 - The rumbling of a growling stomach is called borborygmi (borborygmus)
 - Posted via Metricool for 2026-12-04 18:00 ET, caption: "Lord Byron took a f*cking bear to college and Greg has never been more jealous 🐊👑 Be honest: what would YOU bring to class if dogs were banned? #uselessfacts #funfacts #didyouknow #greg #comedy #history #ostrich"; TikTok title: "The poet who took a bear to college"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2650584082835288254
+
+## Ep 16 — Useless facts #16 (made 2026-12-07)
+- Dancing plague of 1518: in Strasbourg, hundreds of people danced uncontrollably for weeks (cause still unknown)
+- Platypus fur glows (blue-green biofluorescence) under UV light (2020 study, Mammalia)
+- Sudan has more pyramids than Egypt (~200–255 Nubian pyramids vs ~120–138)
+- A cashew grows hanging off the bottom of the cashew apple (the fruit's accessory "apple")
+- Posted via Metricool for 2026-12-07 18:00 ET, caption: "A whole f*cking town danced for weeks and Greg is exhausted just hearing about it 🐊👑 Be honest: how long could YOU dance before you dropped? #uselessfacts #funfacts #didyouknow #greg #comedy #history #platypus"; TikTok title: "The town that couldn't stop dancing"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=1930345040436937101
