@@ -129,3 +129,11 @@ Never reuse a fact from this list.
 - A cashew grows hanging off the bottom of the cashew apple (the fruit's accessory "apple")
 - Posted via Metricool for 2026-12-07 18:00 ET, caption: "A whole f*cking town danced for weeks and Greg is exhausted just hearing about it 🐊👑 Be honest: how long could YOU dance before you dropped? #uselessfacts #funfacts #didyouknow #greg #comedy #history #platypus"; TikTok title: "The town that couldn't stop dancing"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=1930345040436937101
+
+## Ep 17 — Useless facts #17 (made 2026-12-09)
+- Mike the Headless Chicken (Fruita, Colorado): beheaded in 1945 and lived ~18 more months
+- Lightning heats the air to ~50,000°F, about five times hotter than the Sun's surface (~11,000°F) (NWS)
+- Peanuts aren't nuts; they're legumes (same family as beans and peas)
+- A person makes about 0.5–1.5 liters of saliva a day
+- Posted via Metricool for 2026-12-09 18:00 ET, caption: "A chicken lived 18 months with no f*cking head and Greg has never felt more unmotivated 🐊👑 Be honest: how did Mike pull that off? #uselessfacts #funfacts #didyouknow #greg #comedy #history #science"; TikTok title: "The chicken that lived with no head"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2340174891624871147
