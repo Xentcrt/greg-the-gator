@@ -137,3 +137,11 @@ Never reuse a fact from this list.
 - A person makes about 0.5–1.5 liters of saliva a day
 - Posted via Metricool for 2026-12-09 18:00 ET, caption: "A chicken lived 18 months with no f*cking head and Greg has never felt more unmotivated 🐊👑 Be honest: how did Mike pull that off? #uselessfacts #funfacts #didyouknow #greg #comedy #history #science"; TikTok title: "The chicken that lived with no head"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2340174891624871147
+
+## Ep 18 — Useless facts #18 (made 2026-12-10)
+- Pig War, 1859 (San Juan Island): an American shot a Hudson's Bay Company pig; the US and Britain sent troops and warships, and the only casualty was the pig (NPS)
+- Stubbs the cat was honorary mayor of Talkeetna, Alaska for ~20 years (1997–2017)
+- Australia (~4,000 km east–west) is wider than the Moon (~3,476 km diameter)
+- You can't tickle yourself: the brain (cerebellum) predicts the touch and dampens the sensation (UCL, Blakemore)
+- Posted via Metricool for 2026-12-10 18:00 ET, caption: "Two empires almost went to war over one f*cking pig and Greg is on the pig's side 🐊👑 Be honest: who do you think won the Pig War? #uselessfacts #funfacts #didyouknow #greg #comedy #history #pigwar"; TikTok title: "The war over a pig"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=649002887245874182
