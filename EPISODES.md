@@ -145,3 +145,11 @@ Never reuse a fact from this list.
 - You can't tickle yourself: the brain (cerebellum) predicts the touch and dampens the sensation (UCL, Blakemore)
 - Posted via Metricool for 2026-12-10 18:00 ET, caption: "Two empires almost went to war over one f*cking pig and Greg is on the pig's side 🐊👑 Be honest: who do you think won the Pig War? #uselessfacts #funfacts #didyouknow #greg #comedy #history #pigwar"; TikTok title: "The war over a pig"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=649002887245874182
+
+## Ep 19 — Useless facts #19 (made 2026-12-11)
+- Project A119, 1958: the US Air Force planned to detonate a nuclear bomb on the Moon as a show of force for the Space Race; cancelled in 1959
+- Male seahorses get pregnant and give birth (brood pouch), up to ~1,000 babies at once (NOAA)
+- France has the most time zones of any country: 12 (13 when Saint Pierre & Miquelon is on DST); Russia and the US have 11
+- The first domesticated carrots were purple and yellow; orange carrots came much later (first reported in the Netherlands; USDA)
+- Posted via Metricool for 2026-12-11 18:00 ET, caption: "America wanted to nuke the f*cking moon and Greg kind of gets it 🐊👑 Be honest: why do YOU think they wanted to blow up the moon? #uselessfacts #funfacts #didyouknow #greg #comedy #history #space"; TikTok title: "The plan to nuke the moon"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=3206028440180378283
