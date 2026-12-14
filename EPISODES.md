@@ -153,3 +153,11 @@ Never reuse a fact from this list.
 - The first domesticated carrots were purple and yellow; orange carrots came much later (first reported in the Netherlands; USDA)
 - Posted via Metricool for 2026-12-11 18:00 ET, caption: "America wanted to nuke the f*cking moon and Greg kind of gets it 🐊👑 Be honest: why do YOU think they wanted to blow up the moon? #uselessfacts #funfacts #didyouknow #greg #comedy #history #space"; TikTok title: "The plan to nuke the moon"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=3206028440180378283
+
+## Ep 20 — Useless facts #20 (made 2026-12-14)
+- Kentucky Meat Shower, 3 Mar 1876 (Olympia Springs, Bath County): chunks of flesh fell from a clear sky; leading explanation is vultures vomiting in flight
+- Hippos secrete a red-orange fluid ("blood sweat", not true sweat; hipposudoric acid) that absorbs UV like sunscreen and inhibits bacteria
+- Earth has ~3 trillion trees (Crowther et al., Nature 2015), more than the Milky Way's ~100–400 billion stars (NASA)
+- Fortune cookies aren't Chinese: they trace to Japanese tsujiura senbei and were popularised in California (San Francisco, pre-WWI)
+- Posted via Metricool for 2026-12-14 18:00 ET, caption: "It rained f*cking meat in Kentucky and Greg is never going outside again 🐊👑 Be honest: what do YOU think made it rain meat? #uselessfacts #funfacts #didyouknow #greg #comedy #history #hippo"; TikTok title: "The day it rained meat"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-968252401946571566
