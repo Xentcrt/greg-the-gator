@@ -161,3 +161,11 @@ Never reuse a fact from this list.
 - Fortune cookies aren't Chinese: they trace to Japanese tsujiura senbei and were popularised in California (San Francisco, pre-WWI)
 - Posted via Metricool for 2026-12-14 18:00 ET, caption: "It rained f*cking meat in Kentucky and Greg is never going outside again 🐊👑 Be honest: what do YOU think made it rain meat? #uselessfacts #funfacts #didyouknow #greg #comedy #history #hippo"; TikTok title: "The day it rained meat"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-968252401946571566
+
+## Ep 21 — Useless facts #21 (made 2026-12-16)
+- Roman laundries (fullers) soaked clothes in stale urine, and emperor Vespasian taxed urine collection (AD 70s)
+- Cows have "best friends" (preferred partners) and lower heart rates when kept with them (McLennan, Univ. of Northampton, 2013)
+- Maine is the closest US state to Africa (Quoddy Head to Morocco ~3,150 mi; Florida ~4,085 mi)
+- An apple is about 25% air, which is why apples float
+- Posted via Metricool for 2026-12-16 18:00 ET, caption: "Rome did its laundry in p*ss and then f*cking taxed it 🐊👑 Be honest: do YOU have a best friend, or are you losing to a cow? #uselessfacts #funfacts #didyouknow #greg #comedy #history #ancientrome"; TikTok title: "What Rome washed its clothes in"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-5352546333201382005
