@@ -169,3 +169,11 @@ Never reuse a fact from this list.
 - An apple is about 25% air, which is why apples float
 - Posted via Metricool for 2026-12-16 18:00 ET, caption: "Rome did its laundry in p*ss and then f*cking taxed it 🐊👑 Be honest: do YOU have a best friend, or are you losing to a cow? #uselessfacts #funfacts #didyouknow #greg #comedy #history #ancientrome"; TikTok title: "What Rome washed its clothes in"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-5352546333201382005
+
+## Ep 22 — Useless facts #22 (made 2026-12-17)
+- Astronomer Tycho Brahe's tame moose (elk) reportedly drank too much beer at a nobleman's castle, fell down the stairs and died (per his biographer Pierre Gassendi)
+- Reindeer eyes change from gold in summer to blue in winter (the tapetum lucidum behind the retina; Stokkan et al. 2013)
+- Bir Tawil (~2,060 km²), between Egypt and Sudan, is claimed by neither country (claiming it would mean giving up the Hala'ib Triangle)
+- Nostrils take turns: the nasal cycle swaps the dominant one every few hours
+- Posted via Metricool for 2026-12-17 18:00 ET, caption: "A moose got hammered at a castle party and Greg has never felt so f*cking seen 🐊👑 Be honest: which nostril is on shift right now? #uselessfacts #funfacts #didyouknow #greg #comedy #history #reindeer"; TikTok title: "The moose that got drunk"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=2875154706163386505
