@@ -177,3 +177,11 @@ Never reuse a fact from this list.
 - Nostrils take turns: the nasal cycle swaps the dominant one every few hours
 - Posted via Metricool for 2026-12-17 18:00 ET, caption: "A moose got hammered at a castle party and Greg has never felt so f*cking seen 🐊👑 Be honest: which nostril is on shift right now? #uselessfacts #funfacts #didyouknow #greg #comedy #history #reindeer"; TikTok title: "The moose that got drunk"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=2875154706163386505
+
+## Ep 23 — Useless facts #23 (made 2026-12-18)
+- Cadaver Synod, 897: Pope Stephen VI had the corpse of Pope Formosus dug up, propped on a throne and put on trial; found guilty
+- A woodpecker's tongue (with its hyoid bones) wraps around the back of its skull (American Bird Conservancy)
+- The first instruments played in space (harmonica and sleigh bells, Gemini 6, 16 Dec 1965) played "Jingle Bells", as part of a Santa UFO prank by Schirra and Stafford (Smithsonian)
+- The brain has no pain receptors; jazz musician Musa Manzini played guitar during his awake brain surgery (South Africa, 2018)
+- Posted via Metricool for 2026-12-18 18:00 ET, caption: "They put a dead pope on trial and he still had a better lawyer than Greg 🐊👑 What the f*ck do you think he did? #uselessfacts #funfacts #didyouknow #greg #comedy #history #jinglebells"; TikTok title: "The dead pope on trial"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-7238086142235163085
