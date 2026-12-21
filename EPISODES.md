@@ -185,3 +185,11 @@ Never reuse a fact from this list.
 - The brain has no pain receptors; jazz musician Musa Manzini played guitar during his awake brain surgery (South Africa, 2018)
 - Posted via Metricool for 2026-12-18 18:00 ET, caption: "They put a dead pope on trial and he still had a better lawyer than Greg 🐊👑 What the f*ck do you think he did? #uselessfacts #funfacts #didyouknow #greg #comedy #history #jinglebells"; TikTok title: "The dead pope on trial"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-7238086142235163085
+
+## Ep 24 — Useless facts #24 (made 2026-12-21)
+- March 2007: ~170 Swiss soldiers on a training march got lost (rain, unmarked border) and walked about a mile into Liechtenstein; Liechtenstein said nobody really noticed (ABC News)
+- Dung beetles use the Milky Way to roll their dung balls in straight lines (Dacke et al., Lund Univ., Current Biology 2013; Johannesburg planetarium test)
+- Egyptian pyramid builders were paid partly in beer, reportedly ~4–5 liters a day (Smithsonian via VinePair)
+- You can't breathe and swallow at the same time: the epiglottis/larynx close the airway during each swallow (swallow apnea)
+- Posted via Metricool for 2026-12-21 18:00 ET, caption: "Switzerland invaded a whole f*cking country by accident and Greg demands a rematch 🐊👑 Be honest: how do YOU get lost hard enough to invade a country? #uselessfacts #funfacts #didyouknow #greg #comedy #history #switzerland"; TikTok title: "Switzerland invaded by accident"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=379788624882714623
