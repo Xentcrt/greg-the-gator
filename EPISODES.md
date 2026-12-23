@@ -193,3 +193,11 @@ Never reuse a fact from this list.
 - You can't breathe and swallow at the same time: the epiglottis/larynx close the airway during each swallow (swallow apnea)
 - Posted via Metricool for 2026-12-21 18:00 ET, caption: "Switzerland invaded a whole f*cking country by accident and Greg demands a rematch 🐊👑 Be honest: how do YOU get lost hard enough to invade a country? #uselessfacts #funfacts #didyouknow #greg #comedy #history #switzerland"; TikTok title: "Switzerland invaded by accident"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=379788624882714623
+
+## Ep 25 — Useless facts #25 (made 2026-12-23)
+- England's Puritan Parliament banned Christmas in the 1640s (religious observance outlawed 1645, festivals abolished by the 1647 legislation); there were riots, incl. the "Plum Pudding Riots" of 1647; restored in 1660 (History Today, Country Life)
+- Starfish have no brain and no blood; they pump seawater through their bodies instead (SEA LIFE)
+- Honey basically never spoils while sealed; pots of honey thousands of years old were found preserved in Egyptian tombs (Smithsonian)
+- There's a town in Indiana called Santa Claus, where volunteer "elves" answer tens of thousands of letters to Santa every year (Indiana Public Media, Visit Indiana)
+- Posted via Metricool for 2026-12-23 18:00 ET, caption: "England straight up banned f*cking Christmas and Greg is siding with the pudding rioters 🐊👑🎄 Be honest: why would ANYONE ban Christmas? #uselessfacts #funfacts #didyouknow #greg #comedy #christmas #history"; TikTok title: "The year England banned Christmas"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-7172117460394030593
