@@ -201,3 +201,11 @@ Never reuse a fact from this list.
 - There's a town in Indiana called Santa Claus, where volunteer "elves" answer tens of thousands of letters to Santa every year (Indiana Public Media, Visit Indiana)
 - Posted via Metricool for 2026-12-23 18:00 ET, caption: "England straight up banned f*cking Christmas and Greg is siding with the pudding rioters 🐊👑🎄 Be honest: why would ANYONE ban Christmas? #uselessfacts #funfacts #didyouknow #greg #comedy #christmas #history"; TikTok title: "The year England banned Christmas"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-7172117460394030593
+
+## Ep 26 — Useless facts #26 (made 2026-12-24, Christmas Eve)
+- Christmas truce, 1914: on the Western Front, starting Christmas Eve, British and German soldiers stopped fighting and played makeshift soccer games in no man's land (History.com, soldier accounts; no score recorded)
+- Christmas Island's red crabs (~120 million on the island) migrate to the sea by the millions each wet season, forcing road closures and crab tunnels (National Geographic)
+- In WWII Britain's Ministry of Information popularised the idea that carrots gave RAF pilots (e.g. John "Cat's Eyes" Cunningham) night vision; the real edge was airborne radar (Smithsonian; historians debate whether it was meant to fool the Germans)
+- Goosebumps are the same reflex that fluffs up an animal's fur for warmth; humans do it with almost no body hair, so it doesn't warm us (NIH)
+- Posted via Metricool for 2026-12-24 18:00 ET, caption: "Two armies paused a whole f*cking war to play soccer and Greg wants to know the score 🐊👑🎄 Be honest: who do YOU think won? #uselessfacts #funfacts #didyouknow #greg #comedy #christmas #history"; TikTok title: "The war that stopped for soccer"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-1469125029117815
