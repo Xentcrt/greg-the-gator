@@ -209,3 +209,11 @@ Never reuse a fact from this list.
 - Goosebumps are the same reflex that fluffs up an animal's fur for warmth; humans do it with almost no body hair, so it doesn't warm us (NIH)
 - Posted via Metricool for 2026-12-24 18:00 ET, caption: "Two armies paused a whole f*cking war to play soccer and Greg wants to know the score 🐊👑🎄 Be honest: who do YOU think won? #uselessfacts #funfacts #didyouknow #greg #comedy #christmas #history"; TikTok title: "The war that stopped for soccer"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-1469125029117815
+
+## Ep 27 — Useless facts #27 (made 2026-12-25, Christmas Day)
+- Tug of war was an Olympic event at every Summer Games from 1900 to 1920 (Wikipedia / Olympedia)
+- A narwhal's tusk is its left canine tooth, erupting through the upper lip and growing up to ~9 ft (Smithsonian)
+- Pineapple's enzyme bromelain is a protease that breaks down proteins, including some of the protective mucin in your mouth as you eat it (Live Science)
+- Blood Falls (Taylor Glacier, Antarctica) is red because iron-rich, oxygen-free brine rusts when it hits the air; it's not blood (Smithsonian)
+- Posted via Metricool for 2026-12-25 18:00 ET, caption: "Grown men won Olympic gold for pulling a f*cking rope and Greg wants a comeback 🐊👑 Be honest: who wins Olympic tug of war TODAY? #uselessfacts #funfacts #didyouknow #greg #comedy #olympics #narwhal"; TikTok title: "When tug of war was an Olympic sport"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-908046009913556276
