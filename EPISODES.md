@@ -217,3 +217,11 @@ Never reuse a fact from this list.
 - Blood Falls (Taylor Glacier, Antarctica) is red because iron-rich, oxygen-free brine rusts when it hits the air; it's not blood (Smithsonian)
 - Posted via Metricool for 2026-12-25 18:00 ET, caption: "Grown men won Olympic gold for pulling a f*cking rope and Greg wants a comeback 🐊👑 Be honest: who wins Olympic tug of war TODAY? #uselessfacts #funfacts #didyouknow #greg #comedy #olympics #narwhal"; TikTok title: "When tug of war was an Olympic sport"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-908046009913556276
+
+## Ep 28 — Useless facts #28 (made 2026-12-28)
+- Peter the Great introduced a beard tax in Russia in 1698; payers received a token (silver for nobles, copper for commoners) (Smithsonian)
+- A pistol (snapping) shrimp's claw snap makes a collapsing bubble that may flare nearly as hot as the Sun's surface, with a loud pop (Science News, 2001)
+- The Aztecs used cacao beans as currency; ~30 beans bought a rabbit (World History Encyclopedia)
+- Kiribati is the only country whose islands sit in all four hemispheres (Snopes: True; France/UK/US only via territories)
+- Posted via Metricool for 2026-12-28 18:00 ET, caption: "Russia made men pay to keep their f*cking beards and Greg is hiding his chin 🐊👑 Be honest: would you pay the beard tax or shave? #uselessfacts #funfacts #didyouknow #greg #comedy #history #beard"; TikTok title: "The tsar who taxed beards"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-579744289174237919
