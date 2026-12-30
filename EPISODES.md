@@ -225,3 +225,11 @@ Never reuse a fact from this list.
 - Kiribati is the only country whose islands sit in all four hemispheres (Snopes: True; France/UK/US only via territories)
 - Posted via Metricool for 2026-12-28 18:00 ET, caption: "Russia made men pay to keep their f*cking beards and Greg is hiding his chin 🐊👑 Be honest: would you pay the beard tax or shave? #uselessfacts #funfacts #didyouknow #greg #comedy #history #beard"; TikTok title: "The tsar who taxed beards"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-579744289174237919
+
+## Ep 29 — Useless facts #29 (made 2026-12-30)
+- The Hundred Years' War (England vs France) lasted 116 years, conventionally 1337–1453 (History.com)
+- Horses basically can't vomit: a very strong lower esophageal sphincter and the angle where the esophagus meets the stomach (EQUUS, Dr. Joe Bertone)
+- A sugar cube of neutron star material would weigh about 1 billion tons on Earth, about as much as a mountain (NASA)
+- Vatican City (~0.2 sq mi) is smaller than New York's Central Park (History.com)
+- Posted via Metricool for 2026-12-30 18:00 ET, caption: "The Hundred Years' War couldn't even f*cking count and Greg is furious 🐊👑 Be honest: did YOU know it lasted 116 years? #uselessfacts #funfacts #didyouknow #greg #comedy #history #space"; TikTok title: "The Hundred Years' War lasted 116 years"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2197726270775342711
