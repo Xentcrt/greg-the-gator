@@ -233,3 +233,11 @@ Never reuse a fact from this list.
 - Vatican City (~0.2 sq mi) is smaller than New York's Central Park (History.com)
 - Posted via Metricool for 2026-12-30 18:00 ET, caption: "The Hundred Years' War couldn't even f*cking count and Greg is furious 🐊👑 Be honest: did YOU know it lasted 116 years? #uselessfacts #funfacts #didyouknow #greg #comedy #history #space"; TikTok title: "The Hundred Years' War lasted 116 years"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=-2197726270775342711
+
+## Ep 30 — Useless facts #30 (made 2026-12-31, New Year's Eve)
+- In 1752 Britain (and its colonies) switched to the Gregorian calendar: September 2 was followed by September 14, skipping 11 days (Mental Floss)
+- Flamingos are pink because of carotenoid pigments in the algae and brine shrimp they eat; chicks hatch white-grey (Smithsonian's National Zoo)
+- Astronauts say space (the smell clinging to suits after spacewalks) smells like seared steak, hot metal and welding fumes (Space.com)
+- Apples are in the rose family (Rosaceae), along with pears, cherries and almonds
+- Posted via Metricool for 2026-12-31 18:00 ET, caption: "Britain deleted 11 whole f*cking days and Greg wants them back for New Year's 🐊👑🎆 Be honest: what would YOU do with 11 free days? #uselessfacts #funfacts #didyouknow #greg #comedy #history #newyear"; TikTok title: "The year Britain deleted 11 days"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=8410108654450003615
