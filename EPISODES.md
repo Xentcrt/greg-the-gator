@@ -241,3 +241,11 @@ Never reuse a fact from this list.
 - Apples are in the rose family (Rosaceae), along with pears, cherries and almonds
 - Posted via Metricool for 2026-12-31 18:00 ET, caption: "Britain deleted 11 whole f*cking days and Greg wants them back for New Year's 🐊👑🎆 Be honest: what would YOU do with 11 free days? #uselessfacts #funfacts #didyouknow #greg #comedy #history #newyear"; TikTok title: "The year Britain deleted 11 days"; first comment: "which one did you NOT know? 🐊"
 - Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=8410108654450003615
+
+## Ep 31 — Useless facts #31 (made 2027-01-01, New Year's Day)
+- Woolly mammoths survived on Wrangel Island until ~4,000 years ago, centuries after the Great Pyramid of Giza was built (~2560 BC) (WorldAtlas)
+- Snails can have thousands of teeth (roughly 2,000–15,000), in rows on a tongue-like radula (Mental Floss)
+- Some figs (Smyrna/Calimyrna and wild figs) need a female fig wasp to crawl inside to pollinate them, where she often dies; common US figs like Mission and Brown Turkey don't (Live Science)
+- Babies' kneecaps are cartilage, not bone; they start to ossify around ages 2–6 and are mostly bone by ~10–12 (Healthline)
+- Posted via Metricool for 2027-01-01 18:00 ET, caption: "Mammoths were out here vibing while Egypt stacked f*cking rocks and Greg is starting the year confused 🐊👑 Be honest: did YOU know mammoths saw the pyramids? #uselessfacts #funfacts #didyouknow #greg #comedy #history #mammoth"; TikTok title: "Mammoths saw the pyramids"; first comment: "which one did you NOT know? 🐊"
+- Planner: https://app.metricool.com/planner/calendar?blogId=8073640&openWithPostUuid=614721577563410401
